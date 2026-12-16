@@ -1,0 +1,5 @@
+streamlit>=1.50,<2
+pandas>=2.2,<3
+scikit-learn>=1.6,<2
+fuzzywuzzy==0.18.0
+python-Levenshtein>=0.26,<1
